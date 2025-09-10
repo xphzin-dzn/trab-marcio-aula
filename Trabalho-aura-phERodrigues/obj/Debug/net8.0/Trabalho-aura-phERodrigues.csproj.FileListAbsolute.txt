@@ -1,0 +1,14 @@
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/bin/Debug/net8.0/Trabalho-aura-phERodrigues
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/bin/Debug/net8.0/Trabalho-aura-phERodrigues.deps.json
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/bin/Debug/net8.0/Trabalho-aura-phERodrigues.runtimeconfig.json
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/bin/Debug/net8.0/Trabalho-aura-phERodrigues.dll
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/bin/Debug/net8.0/Trabalho-aura-phERodrigues.pdb
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/Trabalho-aura-phERodrigues.GeneratedMSBuildEditorConfig.editorconfig
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/Trabalho-aura-phERodrigues.AssemblyInfoInputs.cache
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/Trabalho-aura-phERodrigues.AssemblyInfo.cs
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/Trabalho-aura-phERodrigues.csproj.CoreCompileInputs.cache
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/Trabalho-aura-phERodrigues.dll
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/refint/Trabalho-aura-phERodrigues.dll
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/Trabalho-aura-phERodrigues.pdb
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/Trabalho-aura-phERodrigues.genruntimeconfig.cache
+/home/aluno/Downloads/Trabalho-aura-phERodrigues/obj/Debug/net8.0/ref/Trabalho-aura-phERodrigues.dll
